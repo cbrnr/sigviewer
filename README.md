@@ -4,6 +4,9 @@
 
 SigViewer is a free, open-source, cross-platform desktop application for exploring biosignal recordings, particularly EEG and MEG. It is designed to stay fast and responsive even with large files, making it easy to inspect multichannel time series and create, edit, or review events such as annotations and artifact selections.
 
+> [!IMPORTANT]
+> Check out [Kymo](https://github.com/cbrnr/kymo), a modern biosignal viewer and the successor to SigViewer. Kymo is much faster and more efficient, so you can open and browse even very large files almost instantly.
+
 ## Features
 
 - Browse multichannel recordings with independent time and amplitude zoom controls.
@@ -25,13 +28,9 @@ Arch Linux users can install SigViewer from the [AUR](https://aur.archlinux.org/
 
 For previous versions, see the [GitHub releases page](https://github.com/cbrnr/sigviewer/releases).
 
-## Changelog and support
+## Changelog
 
-Read the [changelog](CHANGELOG.md) for new features, improvements, and fixes in each release. To report a problem or request a feature, please [open an issue](https://github.com/cbrnr/sigviewer/issues).
-
-## Contributing
-
-Contributions are very welcome! If you would like to implement a feature, fix a bug, or improve the documentation, see the [contribution guidelines](CONTRIBUTING.md) for the development setup and contribution workflow.
+Read the [changelog](CHANGELOG.md) for new features, improvements, and fixes in each release.
 
 ## License
 
